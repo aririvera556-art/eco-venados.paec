@@ -1,0 +1,51 @@
+/* Diseño general */
+body {
+    background-color: #F7F3EF;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+/* Títulos principales */
+h1 {
+    background-color: #34566F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* Títulos secundarios */
+h2 {
+    color: #76518C;
+}
+
+/* Menú de hipervínculos */
+.menu {
+    background-color: #E8DFF0;
+    width: 200px;
+    height: 500px;
+    padding: 15px;
+    float: left;
+    text-align: center;
+}
+
+/* Enlaces del menú */
+.menu a {
+    display: block;
+    background-color: #FFFFFF;
+    color: #A65F42;
+    padding: 12px;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Área del contenido */
+.contenido {
+    background-color: #FFFFFF;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #DDDDDD;
+    text-align: center;
+}
